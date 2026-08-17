@@ -17,7 +17,7 @@ A console-based **Employee Management System** developed using **Java, JDBC, and
 * JDBC
 * MySQL
 * Eclipse IDE
-* MySQL Connector/J
+* MySQL Connector
 
 ## Project Structure
 
@@ -45,8 +45,8 @@ USE employee_management;
 
 CREATE TABLE employee_db (
     id INT PRIMARY KEY,
-    name VARCHAR(100),
-    location VARCHAR(100),
+    name VARCHAR(20),
+    location VARCHAR(20),
     salary FLOAT
 );
 ```
